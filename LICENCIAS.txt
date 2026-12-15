@@ -1,0 +1,37 @@
+Alacazam es gratuito y no tiene uso comercial. Incluye o descarga estos trabajos de otros:
+
+RECONOCIMIENTO DE VOZ
+- Whisper large-v3-turbo y small, de OpenAI. Licencia MIT.
+  https://github.com/openai/whisper
+- whisper.cpp y ggml, de Georgi Gerganov y colaboradores. Licencia MIT.
+  https://github.com/ggml-org/whisper.cpp
+- Silero VAD, de Silero Team. Licencia MIT.
+  https://github.com/snakers4/silero-vad
+- openWakeWord, de David Scripka: modelos de características con los que se entrenó la
+  palabra «Alacazam». Código, Apache 2.0; modelos, CC BY-NC-SA 4.0.
+  https://github.com/dscripka/openWakeWord
+- Huella de voz CAM++, de 3D-Speaker (Alibaba). Licencia Apache 2.0.
+  https://github.com/modelscope/3D-Speaker
+
+VOCES
+- Piper, de Rhasspy (Michael Hansen). Licencia MIT.
+  https://github.com/rhasspy/piper
+- eSpeak NG, que usa Piper para los fonemas. Licencia GPL 3.0. Código fuente:
+  https://github.com/espeak-ng/espeak-ng
+- Voces de https://huggingface.co/rhasspy/piper-voices:
+  - sharvard (España): The Spanish Sharvard Corpus, de V. Aubanel, M. L. García Lecumberri y
+    M. Cooke, https://datashare.ed.ac.uk/handle/10283/574. Licencia CC BY 3.0.
+  - daniela (Argentina): entrenada por larcanio con https://www.openslr.org/61/.
+    Licencia CC BY-SA 4.0.
+  - claude (México): https://huggingface.co/spaces/HirCoir/Piper-TTS-Spanish. Apache 2.0.
+  - davefx (España): https://github.com/OHF-Voice/voice-datasets. CC0.
+  - carlfm (España): https://github.com/carlfm01/my-speech-datasets. Dominio público.
+  - ald (México): https://huggingface.co/datasets/rmcpantoja/Ald_Mexican_Spanish_speech_dataset.
+    The Unlicense.
+
+OTROS
+- ONNX Runtime, de Microsoft. Licencia MIT. https://github.com/microsoft/onnxruntime
+- Cargador de Vulkan, de The Khronos Group y LunarG. Licencia Apache 2.0.
+  https://github.com/KhronosGroup/Vulkan-Loader
+- Bibliotecas de Visual C++, de Microsoft, distribuidas según su licencia.
+- Tauri y las demás bibliotecas de Rust y JavaScript, con licencias MIT, Apache 2.0 y afines.
